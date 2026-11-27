@@ -1,0 +1,11 @@
+@import "tailwindcss";
+
+@theme{
+  --color-lightc: #FCF9F2;
+  --color-darkbr:#6B4C24;
+  --color-borange: #AD4E17;
+  --color-darkb: #342D2D;
+
+  --font-impact: "Impact", "Arial Black", sans-serif;
+
+}
