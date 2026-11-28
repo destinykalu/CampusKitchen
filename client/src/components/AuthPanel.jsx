@@ -3,7 +3,7 @@ import Login from './Login'
 import Registration from './Registration'
 import { useState } from 'react'
 
-export default function AuthPanel(isOpen, onClose) {
+export default function AuthPanel({isOpen, onClose}) {
 
     const [authMode, setAuthMode] = useState('login');
 
@@ -26,8 +26,16 @@ export default function AuthPanel(isOpen, onClose) {
                 &times;
             </button>
         {/** Shared container for forms */}
-        <div className=' max-w-md max-h-[85dvh] overflow-y-auto w-1/2 h-3/4 rounded-2xl bg-darkbr flex flex-col justify-center items-center shadow-2xl '>
-           {authMode === "login" ? <Login /> : <Registration />}
+        <div className='  max-h-[85dvh] overflow-y-auto w-2/3 h-5/6 rounded-2xl bg-darkbr flex flex-col justify-center items-center shadow-2xl '>
+           {authMode === "login" ? (
+                <Login 
+                    onRegister = {() => setAuthMode("register")}
+                /> 
+
+            ): (
+                <Registration 
+                    onLogin = {() => setAuthMode("login")}
+                />)}
 
         </div>
         </div>
