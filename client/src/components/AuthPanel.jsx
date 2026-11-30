@@ -3,6 +3,7 @@ import Login from './Login'
 import Registration from './Registration'
 import { useState } from 'react'
 
+
 export default function AuthPanel({isOpen, onClose}) {
 
     const [authMode, setAuthMode] = useState('login');

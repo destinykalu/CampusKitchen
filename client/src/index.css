@@ -9,3 +9,16 @@
   --font-impact: "Impact", "Arial Black", sans-serif;
 
 }
+
+@layer base {
+    p {
+        @apply font-bold;
+        letter-spacing: normal;
+    }
+
+    h1, h2, h3, h4, h5, h6 {
+        @apply font-impact;
+        letter-spacing: normal;
+        text-transform: none;
+    }
+}
